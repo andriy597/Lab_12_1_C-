@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest12_1.cpp
+E:\політех\Алгоритмізація і програмування\лабораторна №12\Lab12_1_C++\Lab12_1_C++\Lab12_1_C++.cpp(38,15): warning C4244: 'initializing': conversion from 'std::streamoff' to 'long', possible loss of data
+  (compiling source file '/UnitTest12_1.cpp')
+  
+     Creating library E:\політех\Алгоритмізація і програмування\лабораторна №12\Lab12_1_C++\x64\Debug\UnitTest12_1.lib and object E:\політех\Алгоритмізація і програмування\лабораторна №12\Lab12_1_C++\x64\Debug\UnitTest12_1.exp
+  UnitTest12_1.vcxproj -> E:\політех\Алгоритмізація і програмування\лабораторна №12\Lab12_1_C++\x64\Debug\UnitTest12_1.dll
